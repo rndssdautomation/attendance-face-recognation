@@ -1,0 +1,390 @@
+{
+    "2026-04-30": {
+        "7d39853a-83ee-4b35-8aa2-b2876d514006": {
+            "name": "Tegar Subagdja",
+            "first_clockin": "08:50:34",
+            "last_clockout": "08:57:59",
+            "total_work_duration": 7.42,
+            "total_gap_duration": 0.13,
+            "total_gap_hms": "0:00:07",
+            "session_start_time": "08:58:07",
+            "work_history": [
+                {
+                    "work_start_at": "08:50:34",
+                    "work_end_at": "08:57:59",
+                    "work_duration": 7.42,
+                    "work_hms": "0:07:25"
+                }
+            ],
+            "gap_history": [
+                {
+                    "gap_start_at": "08:57:59",
+                    "gap_end_at": "08:58:07",
+                    "gap_duration": 0.13,
+                    "gap_hms": "0:00:07"
+                }
+            ],
+            "last_status": "clockin",
+            "effective_work_minutes": 7.42,
+            "effective_work_hms": "0:07:25"
+        },
+        "e48f8f22-abb8-435d-91b6-0259fe2a021e": {
+            "name": "Freza Taruna",
+            "first_clockin": "09:48:57",
+            "last_clockout": "09:53:23",
+            "total_work_duration": 4.43,
+            "total_gap_duration": 27.02,
+            "total_gap_hms": "0:27:01",
+            "session_start_time": "10:20:24",
+            "work_history": [
+                {
+                    "work_start_at": "09:48:57",
+                    "work_end_at": "09:53:23",
+                    "work_duration": 4.43,
+                    "work_hms": "0:04:25"
+                }
+            ],
+            "gap_history": [
+                {
+                    "gap_start_at": "09:53:23",
+                    "gap_end_at": "10:20:24",
+                    "gap_duration": 27.02,
+                    "gap_hms": "0:27:01"
+                }
+            ],
+            "last_status": "clockin",
+            "effective_work_minutes": 4.43,
+            "effective_work_hms": "0:04:25"
+        },
+        "2ac8b6d4-9109-49cf-9832-fcaec4393fb4": {
+            "name": "Anandira Bizanti Ummaya",
+            "first_clockin": "10:20:24",
+            "last_clockout": null,
+            "total_work_duration": 0,
+            "total_gap_duration": 0,
+            "total_gap_hms": "0:00:00",
+            "session_start_time": "10:20:24",
+            "work_history": [],
+            "gap_history": [],
+            "last_status": "clockin",
+            "effective_work_minutes": 0,
+            "effective_work_hms": "0:00:00"
+        }
+    },
+    "2026-04-29": {
+        "7d39853a-83ee-4b35-8aa2-b2876d514006": {
+            "name": "Tegar Subagdja",
+            "first_clockin": "08:18:31",
+            "last_clockout": "15:11:38",
+            "total_work_duration": 399.08,
+            "total_gap_duration": 14.03,
+            "total_gap_hms": "0:14:01",
+            "session_start_time": "15:11:38",
+            "work_history": [
+                {
+                    "work_start_at": "08:18:31",
+                    "work_end_at": "08:32:57",
+                    "work_duration": 14.43,
+                    "work_hms": "0:14:25"
+                },
+                {
+                    "work_start_at": "08:46:59",
+                    "work_end_at": "15:11:38",
+                    "work_duration": 384.65,
+                    "work_hms": "6:24:39"
+                }
+            ],
+            "gap_history": [
+                {
+                    "gap_start_at": "08:32:57",
+                    "gap_end_at": "08:46:59",
+                    "gap_duration": 14.03,
+                    "gap_hms": "0:14:01"
+                }
+            ],
+            "last_status": "clockout",
+            "effective_work_minutes": 399.08,
+            "effective_work_hms": "6:39:04"
+        },
+        "e48f8f22-abb8-435d-91b6-0259fe2a021e": {
+            "name": "Freza Taruna",
+            "first_clockin": "08:33:52",
+            "last_clockout": "14:59:25",
+            "total_work_duration": 379.54,
+            "total_gap_duration": 7.750000000000001,
+            "total_gap_hms": "0:07:45",
+            "session_start_time": "15:00:04",
+            "work_history": [
+                {
+                    "work_start_at": "08:33:52",
+                    "work_end_at": "09:49:50",
+                    "work_duration": 75.97,
+                    "work_hms": "1:15:58"
+                },
+                {
+                    "work_start_at": "09:50:37",
+                    "work_end_at": "13:30:52",
+                    "work_duration": 220.25,
+                    "work_hms": "3:40:15"
+                },
+                {
+                    "work_start_at": "13:35:56",
+                    "work_end_at": "13:49:44",
+                    "work_duration": 13.8,
+                    "work_hms": "0:13:48"
+                },
+                {
+                    "work_start_at": "13:49:54",
+                    "work_end_at": "14:59:25",
+                    "work_duration": 69.52,
+                    "work_hms": "1:09:31"
+                }
+            ],
+            "gap_history": [
+                {
+                    "gap_start_at": "09:49:50",
+                    "gap_end_at": "09:50:37",
+                    "gap_duration": 0.78,
+                    "gap_hms": "0:00:46"
+                },
+                {
+                    "gap_start_at": "13:30:52",
+                    "gap_end_at": "13:35:56",
+                    "gap_duration": 5.07,
+                    "gap_hms": "0:05:04"
+                },
+                {
+                    "gap_start_at": "13:48:04",
+                    "gap_end_at": "13:48:54",
+                    "gap_duration": 0.83,
+                    "gap_hms": "0:00:49"
+                },
+                {
+                    "gap_start_at": "13:48:54",
+                    "gap_end_at": "13:49:09",
+                    "gap_duration": 0.25,
+                    "gap_hms": "0:00:15"
+                },
+                {
+                    "gap_start_at": "13:49:44",
+                    "gap_end_at": "13:49:54",
+                    "gap_duration": 0.17,
+                    "gap_hms": "0:00:10"
+                },
+                {
+                    "gap_start_at": "14:59:25",
+                    "gap_end_at": "15:00:04",
+                    "gap_duration": 0.65,
+                    "gap_hms": "0:00:39"
+                }
+            ],
+            "last_status": "clockin",
+            "effective_work_minutes": 379.54,
+            "effective_work_hms": "6:19:32"
+        }
+    },
+    "2026-04-28": {
+        "e48f8f22-abb8-435d-91b6-0259fe2a021e": {
+            "name": "Freza Taruna",
+            "first_clockin": "13:21:25",
+            "last_clockout": "15:51:28",
+            "total_work_duration": 126.80000000000004,
+            "total_gap_duration": 23.239999999999995,
+            "total_gap_hms": "0:23:14",
+            "session_start_time": "15:51:28",
+            "work_history": [
+                {
+                    "work_start_at": "13:21:25",
+                    "work_end_at": "13:27:35",
+                    "work_duration": 6.17,
+                    "work_hms": "0:06:10"
+                },
+                {
+                    "work_start_at": "13:29:34",
+                    "work_end_at": "13:35:10",
+                    "work_duration": 5.6,
+                    "work_hms": "0:05:36"
+                },
+                {
+                    "work_start_at": "13:37:10",
+                    "work_end_at": "13:43:03",
+                    "work_duration": 5.88,
+                    "work_hms": "0:05:52"
+                },
+                {
+                    "work_start_at": "13:51:09",
+                    "work_end_at": "14:11:12",
+                    "work_duration": 20.05,
+                    "work_hms": "0:20:03"
+                },
+                {
+                    "work_start_at": "14:11:18",
+                    "work_end_at": "15:00:42",
+                    "work_duration": 49.4,
+                    "work_hms": "0:49:24"
+                },
+                {
+                    "work_start_at": "15:00:50",
+                    "work_end_at": "15:08:31",
+                    "work_duration": 7.68,
+                    "work_hms": "0:07:40"
+                },
+                {
+                    "work_start_at": "15:12:18",
+                    "work_end_at": "15:12:19",
+                    "work_duration": 0.02,
+                    "work_hms": "0:00:01"
+                },
+                {
+                    "work_start_at": "15:14:02",
+                    "work_end_at": "15:14:30",
+                    "work_duration": 0.47,
+                    "work_hms": "0:00:28"
+                },
+                {
+                    "work_start_at": "15:14:34",
+                    "work_end_at": "15:14:45",
+                    "work_duration": 0.18,
+                    "work_hms": "0:00:10"
+                },
+                {
+                    "work_start_at": "15:14:49",
+                    "work_end_at": "15:15:00",
+                    "work_duration": 0.18,
+                    "work_hms": "0:00:10"
+                },
+                {
+                    "work_start_at": "15:15:04",
+                    "work_end_at": "15:15:15",
+                    "work_duration": 0.18,
+                    "work_hms": "0:00:10"
+                },
+                {
+                    "work_start_at": "15:15:19",
+                    "work_end_at": "15:15:30",
+                    "work_duration": 0.18,
+                    "work_hms": "0:00:10"
+                },
+                {
+                    "work_start_at": "15:15:34",
+                    "work_end_at": "15:15:45",
+                    "work_duration": 0.18,
+                    "work_hms": "0:00:10"
+                },
+                {
+                    "work_start_at": "15:15:50",
+                    "work_end_at": "15:16:00",
+                    "work_duration": 0.17,
+                    "work_hms": "0:00:10"
+                },
+                {
+                    "work_start_at": "15:16:05",
+                    "work_end_at": "15:46:22",
+                    "work_duration": 30.28,
+                    "work_hms": "0:30:16"
+                },
+                {
+                    "work_start_at": "15:51:17",
+                    "work_end_at": "15:51:28",
+                    "work_duration": 0.18,
+                    "work_hms": "0:00:10"
+                }
+            ],
+            "gap_history": [
+                {
+                    "gap_start_at": "13:27:35",
+                    "gap_end_at": "13:29:34",
+                    "gap_duration": 1.98,
+                    "gap_hms": "0:01:58"
+                },
+                {
+                    "gap_start_at": "13:35:10",
+                    "gap_end_at": "13:37:10",
+                    "gap_duration": 2.0,
+                    "gap_hms": "0:02:00"
+                },
+                {
+                    "gap_start_at": "13:43:03",
+                    "gap_end_at": "13:51:09",
+                    "gap_duration": 8.1,
+                    "gap_hms": "0:08:06"
+                },
+                {
+                    "gap_start_at": "14:11:12",
+                    "gap_end_at": "14:11:18",
+                    "gap_duration": 0.1,
+                    "gap_hms": "0:00:06"
+                },
+                {
+                    "gap_start_at": "15:00:42",
+                    "gap_end_at": "15:00:50",
+                    "gap_duration": 0.13,
+                    "gap_hms": "0:00:07"
+                },
+                {
+                    "gap_start_at": "15:08:31",
+                    "gap_end_at": "15:12:18",
+                    "gap_duration": 3.78,
+                    "gap_hms": "0:03:46"
+                },
+                {
+                    "gap_start_at": "15:12:19",
+                    "gap_end_at": "15:14:02",
+                    "gap_duration": 1.72,
+                    "gap_hms": "0:01:43"
+                },
+                {
+                    "gap_start_at": "15:14:30",
+                    "gap_end_at": "15:14:34",
+                    "gap_duration": 0.07,
+                    "gap_hms": "0:00:04"
+                },
+                {
+                    "gap_start_at": "15:14:45",
+                    "gap_end_at": "15:14:49",
+                    "gap_duration": 0.07,
+                    "gap_hms": "0:00:04"
+                },
+                {
+                    "gap_start_at": "15:15:00",
+                    "gap_end_at": "15:15:04",
+                    "gap_duration": 0.07,
+                    "gap_hms": "0:00:04"
+                },
+                {
+                    "gap_start_at": "15:15:15",
+                    "gap_end_at": "15:15:19",
+                    "gap_duration": 0.07,
+                    "gap_hms": "0:00:04"
+                },
+                {
+                    "gap_start_at": "15:15:30",
+                    "gap_end_at": "15:15:34",
+                    "gap_duration": 0.07,
+                    "gap_hms": "0:00:04"
+                },
+                {
+                    "gap_start_at": "15:15:45",
+                    "gap_end_at": "15:15:50",
+                    "gap_duration": 0.08,
+                    "gap_hms": "0:00:04"
+                },
+                {
+                    "gap_start_at": "15:16:00",
+                    "gap_end_at": "15:16:05",
+                    "gap_duration": 0.08,
+                    "gap_hms": "0:00:04"
+                },
+                {
+                    "gap_start_at": "15:46:22",
+                    "gap_end_at": "15:51:17",
+                    "gap_duration": 4.92,
+                    "gap_hms": "0:04:55"
+                }
+            ],
+            "last_status": "clockout",
+            "effective_work_minutes": 126.8,
+            "effective_work_hms": "2:06:48"
+        }
+    }
+}

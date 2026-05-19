@@ -1,0 +1,29 @@
+{
+    "date": "2026-05-18",
+    "logs": {
+        "2026-05-18_62f252d6-4607-431d-b567-3323951a76e3_clockin": {
+            "name": "Zulfa Nurfajri Sani",
+            "photo": "2026-05-18_15-10-49_62f252d6-4607-431d-b567-3323951a76e3_clockin.jpg",
+            "confidence": 0.3932,
+            "time": "15:10:49"
+        },
+        "2026-05-18_62f252d6-4607-431d-b567-3323951a76e3_clockout": {
+            "name": "Zulfa Nurfajri Sani",
+            "photo": "2026-05-18_15-15-20_62f252d6-4607-431d-b567-3323951a76e3_clockout.jpg",
+            "confidence": 0.39039999999999997,
+            "time": "15:15:20"
+        },
+        "2026-05-18_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockin": {
+            "name": "Freza Taruna",
+            "photo": "2026-05-18_15-12-08_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockin.jpg",
+            "confidence": 0.45770000000000005,
+            "time": "15:12:08"
+        },
+        "2026-05-18_507d7b44-2769-4a09-86f7-73774dd45adb_clockin": {
+            "name": "Agnan Mukorobin",
+            "photo": "2026-05-18_15-12-18_507d7b44-2769-4a09-86f7-73774dd45adb_clockin.jpg",
+            "confidence": 0.4509,
+            "time": "15:12:18"
+        }
+    }
+}

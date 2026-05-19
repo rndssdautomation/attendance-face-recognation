@@ -1,0 +1,3377 @@
+[
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8387,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_13-27-35_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:35:10"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8172,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_13-35-10_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:35:25"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8014,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_13-35-25_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:36:51"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8095,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_13-36-51_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:43:03"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8193,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_13-43-03_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:51:29"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7939,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_13-51-29_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:52:30"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7028,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_13-52-30_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:53:36"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8317,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_13-53-36_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:02:28"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7329000000000001,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_14-02-28_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:07:32"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8497,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_14-07-32_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:09:12"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7970999999999999,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_14-09-12_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:11:12"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8308,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_14-11-12_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:15:42"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7929999999999999,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_14-15-42_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:16:32"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7585999999999999,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_14-16-32_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:22:06"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7777,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_14-22-06_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:27:40"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8076000000000001,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_14-27-40_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:54:48"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7892,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_14-54-48_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:00:42"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7967,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-00-42_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:07:28"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5865,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-07-28_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:08:31"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7461,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-08-31_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:12:19"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7693000000000001,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-12-19_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:14:30"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7537,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-14-30_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:14:45"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7914,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-14-45_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:15:00"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8359000000000001,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-15-00_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:15:15"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.523,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-15-15_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:15:30"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8029999999999999,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-15-30_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:15:45"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8009999999999999,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-15-45_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:16:00"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7828,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-16-00_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:20:26"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6854,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-20-26_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:46:22"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7648999999999999,
+        "date": "2026-04-28",
+        "replaced_snapshot": "2026-04-28_15-46-22_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:51:28"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8244,
+        "date": "2026-04-29",
+        "replaced_snapshot": "2026-04-29_09-49-50_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:03:02"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8168000000000001,
+        "date": "2026-04-29",
+        "replaced_snapshot": "2026-04-29_13-50-37_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:46:01"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8022,
+        "date": "2026-04-29",
+        "replaced_snapshot": "2026-04-29_14-46-01_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:59:25"
+    },
+    {
+        "userId": "7d39853a-83ee-4b35-8aa2-b2876d514006",
+        "name": "Tegar Subagdja",
+        "department": "-",
+        "confidence": 0.6098,
+        "date": "2026-04-29",
+        "replaced_snapshot": "2026-04-29_08-32-57_7d39853a-83ee-4b35-8aa2-b2876d514006_clockout.jpg",
+        "replaced_at": "15:11:38"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6059,
+        "date": "2026-04-30",
+        "replaced_snapshot": "2026-04-30_09-53-23_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:05:10"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4174,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-39-18_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:39:42"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3868,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-39-42_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:41:06"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.484,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-41-06_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:41:42"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.3689,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-41-17_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "08:42:06"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.44780000000000003,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-41-42_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:44:37"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.3654,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-42-06_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "08:47:05"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.38539999999999996,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-44-37_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:47:40"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-47-05_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "08:50:43"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3957,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-47-40_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:53:08"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3632,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-53-08_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:53:26"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4325,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-50-43_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "08:53:34"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3688,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-53-26_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:53:43"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.5176,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-53-34_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "08:54:08"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.44060000000000005,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-54-08_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "08:54:23"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.37439999999999996,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-53-43_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:54:44"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3716,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-54-44_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:55:42"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.3936,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-54-23_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "08:56:11"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.44,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-55-42_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:56:37"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.38,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-56-37_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:57:10"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3614,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-57-10_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "08:58:20"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.3764,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-56-11_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "09:04:31"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.40049999999999997,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_09-04-31_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "09:05:30"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.3693,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_09-05-30_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "09:09:57"
+    },
+    {
+        "userId": "7d39853a-83ee-4b35-8aa2-b2876d514006",
+        "name": "Tegar Subagdja",
+        "department": "-",
+        "confidence": 0.4972,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_09-33-09_7d39853a-83ee-4b35-8aa2-b2876d514006_clockout.jpg",
+        "replaced_at": "12:06:13"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.35450000000000004,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-58-20_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "12:06:15"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.3591,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_09-04-07_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "12:09:28"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.3957,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-09-28_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "12:11:31"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.3912,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-11-31_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "12:12:04"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.5799,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-13-43_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "12:13:58"
+    },
+    {
+        "userId": "7d39853a-83ee-4b35-8aa2-b2876d514006",
+        "name": "Tegar Subagdja",
+        "department": "-",
+        "confidence": 0.35840000000000005,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-06-13_7d39853a-83ee-4b35-8aa2-b2876d514006_clockout.jpg",
+        "replaced_at": "12:15:58"
+    },
+    {
+        "userId": "ca27d5ff-54d2-4450-a63f-d75cefb93cef",
+        "name": "Kevin Gifari Adriansyah",
+        "department": "-",
+        "confidence": 0.3503,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-02-59_ca27d5ff-54d2-4450-a63f-d75cefb93cef_clockout.jpg",
+        "replaced_at": "12:23:43"
+    },
+    {
+        "userId": "5e35a7ef-73a7-486a-8812-57429b9a92d8",
+        "name": "Bunga Nur Ramadhan",
+        "department": "-",
+        "confidence": 0.3592,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-06-57_5e35a7ef-73a7-486a-8812-57429b9a92d8_clockout.jpg",
+        "replaced_at": "12:26:11"
+    },
+    {
+        "userId": "7e18e71f-6d26-4947-ba0c-15c0aaeb749e",
+        "name": "Agam Sulistyo",
+        "department": "-",
+        "confidence": 0.3688,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-29-34_7e18e71f-6d26-4947-ba0c-15c0aaeb749e_clockout.jpg",
+        "replaced_at": "12:34:57"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.3741,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-06-07_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "12:43:30"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.386,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-06-13_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "12:43:31"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.3593,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-43-30_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "12:59:01"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.4747,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-59-01_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "12:59:16"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.3666,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-59-16_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "12:59:32"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.5022,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-59-32_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "12:59:47"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.4982,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-59-47_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "13:00:02"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.5564,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_13-00-02_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "13:00:17"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.4968,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_13-00-17_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "13:00:32"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.451,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_09-09-57_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "13:22:38"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.3549,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_13-22-38_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "13:23:14"
+    },
+    {
+        "userId": "57e54ed3-dad4-4a6c-8e9e-2a89e88d19c0",
+        "name": "Dewi Aprilia Sari",
+        "department": "-",
+        "confidence": 0.4054,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_08-57-08_57e54ed3-dad4-4a6c-8e9e-2a89e88d19c0_clockout.jpg",
+        "replaced_at": "13:24:16"
+    },
+    {
+        "userId": "57e54ed3-dad4-4a6c-8e9e-2a89e88d19c0",
+        "name": "Dewi Aprilia Sari",
+        "department": "-",
+        "confidence": 0.35450000000000004,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_13-24-16_57e54ed3-dad4-4a6c-8e9e-2a89e88d19c0_clockout.jpg",
+        "replaced_at": "13:38:20"
+    },
+    {
+        "userId": "7a4f86d0-75ae-4e2d-904a-1711bf97d3ab",
+        "name": "Melati Septiana",
+        "department": "-",
+        "confidence": 0.4194,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-06-56_7a4f86d0-75ae-4e2d-904a-1711bf97d3ab_clockout.jpg",
+        "replaced_at": "13:38:22"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.377,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-12-04_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "13:39:14"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.405,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_13-39-14_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "13:44:18"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.4048,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_13-44-18_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "13:44:45"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3945,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_12-06-15_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:46:16"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4499,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_13-46-16_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:53:25"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.38060000000000005,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_13-53-25_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:53:43"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.41100000000000003,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_13-53-43_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:46:52"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4174,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_14-46-51_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:53:19"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3864,
+        "date": "2026-05-04",
+        "replaced_snapshot": "2026-05-04_14-53-19_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:54:12"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3763,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-18-55_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "11:23:56"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3754,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-23-56_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "11:24:27"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4276,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-24-27_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "11:30:31"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4432,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-30-31_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "11:39:47"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.39590000000000003,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-39-47_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "11:50:53"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4595,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-50-53_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "11:53:27"
+    },
+    {
+        "userId": "b89b6401-8551-4dd7-8d48-f28ff3089c90",
+        "name": "Jefanny Suryawan",
+        "department": "-",
+        "confidence": 0.358,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_09-04-30_b89b6401-8551-4dd7-8d48-f28ff3089c90_clockout.jpg",
+        "replaced_at": "11:55:48"
+    },
+    {
+        "userId": "7d39853a-83ee-4b35-8aa2-b2876d514006",
+        "name": "Tegar Subagdja",
+        "department": "-",
+        "confidence": 0.355,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_07-57-19_7d39853a-83ee-4b35-8aa2-b2876d514006_clockout.jpg",
+        "replaced_at": "11:56:53"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.478,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-54-40_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "11:56:55"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4799,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-56-55_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "11:57:10"
+    },
+    {
+        "userId": "6fd2cac2-ac47-475f-bf79-a9291465e5ef",
+        "name": "Yohanes Ruben Sujatmiko",
+        "department": "-",
+        "confidence": 0.3528,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-01-58_6fd2cac2-ac47-475f-bf79-a9291465e5ef_clockout.jpg",
+        "replaced_at": "12:02:13"
+    },
+    {
+        "userId": "7d39853a-83ee-4b35-8aa2-b2876d514006",
+        "name": "Tegar Subagdja",
+        "department": "-",
+        "confidence": 0.3686,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-56-53_7d39853a-83ee-4b35-8aa2-b2876d514006_clockout.jpg",
+        "replaced_at": "12:02:25"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.3689,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_09-02-53_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "12:02:27"
+    },
+    {
+        "userId": "7a4f86d0-75ae-4e2d-904a-1711bf97d3ab",
+        "name": "Melati Septiana",
+        "department": "-",
+        "confidence": 0.355,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_08-56-22_7a4f86d0-75ae-4e2d-904a-1711bf97d3ab_clockout.jpg",
+        "replaced_at": "12:02:29"
+    },
+    {
+        "userId": "507d7b44-2769-4a09-86f7-73774dd45adb",
+        "name": "Agnan Mukorobin",
+        "department": "-",
+        "confidence": 0.36810000000000004,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_08-18-33_507d7b44-2769-4a09-86f7-73774dd45adb_clockout.jpg",
+        "replaced_at": "12:02:36"
+    },
+    {
+        "userId": "2ac8b6d4-9109-49cf-9832-fcaec4393fb4",
+        "name": "Anandira Bizanti Ummaya",
+        "department": "-",
+        "confidence": 0.3833,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_07-42-34_2ac8b6d4-9109-49cf-9832-fcaec4393fb4_clockout.jpg",
+        "replaced_at": "12:03:36"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.42810000000000004,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-53-27_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "12:03:38"
+    },
+    {
+        "userId": "b89b6401-8551-4dd7-8d48-f28ff3089c90",
+        "name": "Jefanny Suryawan",
+        "department": "-",
+        "confidence": 0.40619999999999995,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-55-48_b89b6401-8551-4dd7-8d48-f28ff3089c90_clockout.jpg",
+        "replaced_at": "12:05:18"
+    },
+    {
+        "userId": "b89b6401-8551-4dd7-8d48-f28ff3089c90",
+        "name": "Jefanny Suryawan",
+        "department": "-",
+        "confidence": 0.41950000000000004,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-05-18_b89b6401-8551-4dd7-8d48-f28ff3089c90_clockout.jpg",
+        "replaced_at": "12:05:34"
+    },
+    {
+        "userId": "b89b6401-8551-4dd7-8d48-f28ff3089c90",
+        "name": "Jefanny Suryawan",
+        "department": "-",
+        "confidence": 0.39659999999999995,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-05-34_b89b6401-8551-4dd7-8d48-f28ff3089c90_clockout.jpg",
+        "replaced_at": "12:05:58"
+    },
+    {
+        "userId": "2ac8b6d4-9109-49cf-9832-fcaec4393fb4",
+        "name": "Anandira Bizanti Ummaya",
+        "department": "-",
+        "confidence": 0.396,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-03-36_2ac8b6d4-9109-49cf-9832-fcaec4393fb4_clockout.jpg",
+        "replaced_at": "12:21:38"
+    },
+    {
+        "userId": "7e18e71f-6d26-4947-ba0c-15c0aaeb749e",
+        "name": "Agam Sulistyo",
+        "department": "-",
+        "confidence": 0.3811,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-06-17_7e18e71f-6d26-4947-ba0c-15c0aaeb749e_clockout.jpg",
+        "replaced_at": "12:23:10"
+    },
+    {
+        "userId": "507d7b44-2769-4a09-86f7-73774dd45adb",
+        "name": "Agnan Mukorobin",
+        "department": "-",
+        "confidence": 0.3831,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-02-36_507d7b44-2769-4a09-86f7-73774dd45adb_clockout.jpg",
+        "replaced_at": "12:29:56"
+    },
+    {
+        "userId": "6fd2cac2-ac47-475f-bf79-a9291465e5ef",
+        "name": "Yohanes Ruben Sujatmiko",
+        "department": "-",
+        "confidence": 0.3739,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-02-13_6fd2cac2-ac47-475f-bf79-a9291465e5ef_clockout.jpg",
+        "replaced_at": "12:43:49"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.379,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-01-34_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "12:44:02"
+    },
+    {
+        "userId": "7a4f86d0-75ae-4e2d-904a-1711bf97d3ab",
+        "name": "Melati Septiana",
+        "department": "-",
+        "confidence": 0.3563,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-02-29_7a4f86d0-75ae-4e2d-904a-1711bf97d3ab_clockout.jpg",
+        "replaced_at": "13:33:50"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.36369999999999997,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-03-38_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:33:59"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.40149999999999997,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_13-33-59_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:42:33"
+    },
+    {
+        "userId": "6fd2cac2-ac47-475f-bf79-a9291465e5ef",
+        "name": "Yohanes Ruben Sujatmiko",
+        "department": "-",
+        "confidence": 0.4276,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-43-49_6fd2cac2-ac47-475f-bf79-a9291465e5ef_clockout.jpg",
+        "replaced_at": "13:43:20"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4448,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_13-42-33_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:43:31"
+    },
+    {
+        "userId": "b89b6401-8551-4dd7-8d48-f28ff3089c90",
+        "name": "Jefanny Suryawan",
+        "department": "-",
+        "confidence": 0.43329999999999996,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-05-58_b89b6401-8551-4dd7-8d48-f28ff3089c90_clockout.jpg",
+        "replaced_at": "13:47:37"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.462,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_13-47-59_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "13:48:14"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.4056,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_13-48-14_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "13:48:52"
+    },
+    {
+        "userId": "6fd2cac2-ac47-475f-bf79-a9291465e5ef",
+        "name": "Yohanes Ruben Sujatmiko",
+        "department": "-",
+        "confidence": 0.391,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_13-43-20_6fd2cac2-ac47-475f-bf79-a9291465e5ef_clockout.jpg",
+        "replaced_at": "14:16:09"
+    },
+    {
+        "userId": "7d39853a-83ee-4b35-8aa2-b2876d514006",
+        "name": "Tegar Subagdja",
+        "department": "-",
+        "confidence": 0.5118,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-02-25_7d39853a-83ee-4b35-8aa2-b2876d514006_clockout.jpg",
+        "replaced_at": "14:52:28"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.40850000000000003,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_11-57-10_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "15:02:23"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.5136999999999999,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_15-02-23_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "15:02:38"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.41619999999999996,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_15-02-38_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "15:09:37"
+    },
+    {
+        "userId": "6fd2cac2-ac47-475f-bf79-a9291465e5ef",
+        "name": "Yohanes Ruben Sujatmiko",
+        "department": "-",
+        "confidence": 0.3907,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_14-16-09_6fd2cac2-ac47-475f-bf79-a9291465e5ef_clockout.jpg",
+        "replaced_at": "15:45:42"
+    },
+    {
+        "userId": "6fd2cac2-ac47-475f-bf79-a9291465e5ef",
+        "name": "Yohanes Ruben Sujatmiko",
+        "department": "-",
+        "confidence": 0.41950000000000004,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_15-45-42_6fd2cac2-ac47-475f-bf79-a9291465e5ef_clockout.jpg",
+        "replaced_at": "16:05:02"
+    },
+    {
+        "userId": "5e35a7ef-73a7-486a-8812-57429b9a92d8",
+        "name": "Bunga Nur Ramadhan",
+        "department": "-",
+        "confidence": 0.43829999999999997,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-44-01_5e35a7ef-73a7-486a-8812-57429b9a92d8_clockout.jpg",
+        "replaced_at": "17:11:08"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5065,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_13-43-31_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "17:11:24"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.446,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-02-27_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "17:11:35"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4425,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_17-11-24_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "17:11:53"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.4199,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_17-11-35_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "17:11:56"
+    },
+    {
+        "userId": "507d7b44-2769-4a09-86f7-73774dd45adb",
+        "name": "Agnan Mukorobin",
+        "department": "-",
+        "confidence": 0.4257,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_12-29-56_507d7b44-2769-4a09-86f7-73774dd45adb_clockout.jpg",
+        "replaced_at": "17:11:58"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.5195000000000001,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_17-11-56_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "17:12:28"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.5067,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_17-12-28_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "17:12:43"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.49560000000000004,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_17-12-43_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "17:12:58"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.4404,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_17-12-58_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "17:14:00"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.409,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_17-14-00_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "17:14:33"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.40700000000000003,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_13-48-52_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "17:15:03"
+    },
+    {
+        "userId": "b89b6401-8551-4dd7-8d48-f28ff3089c90",
+        "name": "Jefanny Suryawan",
+        "department": "-",
+        "confidence": 0.4326,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_13-47-37_b89b6401-8551-4dd7-8d48-f28ff3089c90_clockout.jpg",
+        "replaced_at": "17:15:04"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.4596,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_17-14-33_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "17:15:31"
+    },
+    {
+        "userId": "5eb6501c-8bc8-4041-8936-5a373be9fdfb",
+        "name": "Kiki Aldzikri",
+        "department": "-",
+        "confidence": 0.39380000000000004,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_17-15-31_5eb6501c-8bc8-4041-8936-5a373be9fdfb_clockout.jpg",
+        "replaced_at": "17:16:25"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.39770000000000005,
+        "date": "2026-05-05",
+        "replaced_snapshot": "2026-05-05_15-09-37_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "17:24:43"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.4426,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_07-44-05_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "07:44:21"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.3975,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_07-44-21_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "07:44:39"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.41840000000000005,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_07-44-39_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "07:44:58"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.39049999999999996,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_07-44-58_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "07:45:24"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5819,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-02-04_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:02:19"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4526,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-02-19_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:02:34"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.40909999999999996,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-02-34_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:02:51"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.46270000000000006,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-02-51_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:03:06"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.47200000000000003,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-03-06_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:03:21"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5861,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-03-21_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:03:36"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4251,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-03-36_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:03:51"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.445,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-03-51_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:04:06"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6652,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-04-06_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:04:21"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5292,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-04-21_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:04:39"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4484,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-04-39_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:04:54"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4103,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-04-54_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:05:12"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6169,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-05-12_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:05:27"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3926,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-05-27_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:05:49"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3918,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-05-49_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:06:04"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3994,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-06-04_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:06:22"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5645,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-06-22_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:06:37"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4861,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-06-37_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:07:18"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4738,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-07-18_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:07:33"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4292,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-07-33_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:09:32"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6317,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-09-32_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:09:47"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4165,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-09-47_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:10:02"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.455,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-10-02_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:10:52"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.40409999999999996,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-10-52_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:11:09"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5659000000000001,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-11-09_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:11:24"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4454,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-11-24_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:11:39"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.40549999999999997,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-11-39_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:11:55"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6011,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-11-55_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:12:10"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.43829999999999997,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-12-10_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:12:30"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3917,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-12-30_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:12:48"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5316,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-12-48_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:13:03"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4045,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-13-03_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:13:18"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6648999999999999,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-13-18_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:13:33"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.48869999999999997,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-13-33_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:13:48"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5956,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-13-48_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:14:03"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6027,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-14-03_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:14:18"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4205,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-14-18_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:14:36"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.609,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-14-36_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:14:51"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.526,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-14-51_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:15:06"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4065,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-15-06_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:15:21"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5761,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-15-21_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:15:36"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4045,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-15-36_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:15:51"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.45380000000000004,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-15-51_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:16:08"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3906,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-16-08_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:16:23"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.41700000000000004,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-16-23_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:16:41"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.41869999999999996,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-16-41_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:16:56"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3998,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-16-56_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:17:13"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.40409999999999996,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-17-13_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:21:47"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4048,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-21-47_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:22:22"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.45659999999999995,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_07-47-30_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "10:30:32"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4033,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-30-32_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "10:39:13"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.39490000000000003,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-39-13_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "10:44:10"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.39770000000000005,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-44-10_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "10:46:00"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.5021,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-46-00_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "10:51:59"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.47700000000000004,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-51-59_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "10:52:34"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4545,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-52-34_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "10:56:07"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.3942,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-57-15_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "10:58:32"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4064,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-56-07_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "10:58:58"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.3948,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-58-58_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "11:05:24"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.40740000000000004,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-05-24_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "11:10:33"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.4,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-58-32_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "11:11:54"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.40850000000000003,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-10-32_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "11:12:12"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.425,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-11-54_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "11:22:06"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.5174,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-22-06_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "11:22:21"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.41960000000000003,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-22-21_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "11:41:48"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.4425,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-41-48_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "11:42:03"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.39409999999999995,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-42-03_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "11:43:24"
+    },
+    {
+        "userId": "0a7c5e91-f58c-4f03-9984-df226b3e0eb8",
+        "name": "Audi Sulistyo Prabowo",
+        "department": "-",
+        "confidence": 0.3983,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-43-24_0a7c5e91-f58c-4f03-9984-df226b3e0eb8_clockout.jpg",
+        "replaced_at": "11:43:45"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4579,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-12-12_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "11:50:13"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4799,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_11-50-13_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "12:00:34"
+    },
+    {
+        "userId": "ca27d5ff-54d2-4450-a63f-d75cefb93cef",
+        "name": "Kevin Gifari Adriansyah",
+        "department": "-",
+        "confidence": 0.39280000000000004,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_08-01-41_ca27d5ff-54d2-4450-a63f-d75cefb93cef_clockout.jpg",
+        "replaced_at": "12:01:11"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4228,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_10-22-22_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "12:01:35"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.43090000000000006,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-00-34_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "12:03:40"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.40740000000000004,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_07-58-03_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "12:04:06"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.39270000000000005,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-03-40_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "12:16:25"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4096,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-16-25_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "12:24:56"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.414,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-24-56_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "12:41:37"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.39520000000000005,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-41-37_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "12:53:37"
+    },
+    {
+        "userId": "507d7b44-2769-4a09-86f7-73774dd45adb",
+        "name": "Agnan Mukorobin",
+        "department": "-",
+        "confidence": 0.3982,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-01-12_507d7b44-2769-4a09-86f7-73774dd45adb_clockout.jpg",
+        "replaced_at": "12:57:21"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.42229999999999995,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-53-37_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "13:27:25"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.3998,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-04-06_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "14:12:21"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.4439,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_14-12-21_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "14:12:36"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.3921,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_13-27-25_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "14:17:34"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.4065,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_14-12-36_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "14:17:50"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.4243,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_14-17-34_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "14:18:00"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4489,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-01-35_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:19:30"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3917,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_14-19-30_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:20:00"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.396,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_14-18-00_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "14:20:10"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4378,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_14-20-00_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:20:19"
+    },
+    {
+        "userId": "6fd2cac2-ac47-475f-bf79-a9291465e5ef",
+        "name": "Yohanes Ruben Sujatmiko",
+        "department": "-",
+        "confidence": 0.39049999999999996,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_13-45-19_6fd2cac2-ac47-475f-bf79-a9291465e5ef_clockout.jpg",
+        "replaced_at": "15:58:34"
+    },
+    {
+        "userId": "6fd2cac2-ac47-475f-bf79-a9291465e5ef",
+        "name": "Yohanes Ruben Sujatmiko",
+        "department": "-",
+        "confidence": 0.3918,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_15-58-34_6fd2cac2-ac47-475f-bf79-a9291465e5ef_clockout.jpg",
+        "replaced_at": "16:19:48"
+    },
+    {
+        "userId": "507d7b44-2769-4a09-86f7-73774dd45adb",
+        "name": "Agnan Mukorobin",
+        "department": "-",
+        "confidence": 0.3971,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-57-21_507d7b44-2769-4a09-86f7-73774dd45adb_clockout.jpg",
+        "replaced_at": "17:13:48"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.40159999999999996,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_15-34-44_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "17:13:58"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4203,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_14-20-19_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "17:15:07"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4208,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_17-15-07_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "17:15:43"
+    },
+    {
+        "userId": "2ac8b6d4-9109-49cf-9832-fcaec4393fb4",
+        "name": "Anandira Bizanti Ummaya",
+        "department": "-",
+        "confidence": 0.40090000000000003,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_17-16-07_2ac8b6d4-9109-49cf-9832-fcaec4393fb4_clockout.jpg",
+        "replaced_at": "17:16:25"
+    },
+    {
+        "userId": "2ac8b6d4-9109-49cf-9832-fcaec4393fb4",
+        "name": "Anandira Bizanti Ummaya",
+        "department": "-",
+        "confidence": 0.5888,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_17-16-25_2ac8b6d4-9109-49cf-9832-fcaec4393fb4_clockout.jpg",
+        "replaced_at": "17:16:40"
+    },
+    {
+        "userId": "2ac8b6d4-9109-49cf-9832-fcaec4393fb4",
+        "name": "Anandira Bizanti Ummaya",
+        "department": "-",
+        "confidence": 0.4216,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_17-16-40_2ac8b6d4-9109-49cf-9832-fcaec4393fb4_clockout.jpg",
+        "replaced_at": "17:16:59"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4169,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_17-15-43_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "17:17:21"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.3907,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_14-20-10_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "17:17:27"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.41960000000000003,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_17-17-21_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "17:17:40"
+    },
+    {
+        "userId": "7d39853a-83ee-4b35-8aa2-b2876d514006",
+        "name": "Tegar Subagdja",
+        "department": "-",
+        "confidence": 0.4925,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-01-38_7d39853a-83ee-4b35-8aa2-b2876d514006_clockout.jpg",
+        "replaced_at": "17:24:37"
+    },
+    {
+        "userId": "774cfb8c-d8e8-4f1c-ba8a-77da1152721f",
+        "name": "Roynaldo Davinchi Surbakti",
+        "department": "-",
+        "confidence": 0.41,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-44-05_774cfb8c-d8e8-4f1c-ba8a-77da1152721f_clockout.jpg",
+        "replaced_at": "17:34:55"
+    },
+    {
+        "userId": "774cfb8c-d8e8-4f1c-ba8a-77da1152721f",
+        "name": "Roynaldo Davinchi Surbakti",
+        "department": "-",
+        "confidence": 0.44270000000000004,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_17-34-55_774cfb8c-d8e8-4f1c-ba8a-77da1152721f_clockout.jpg",
+        "replaced_at": "17:35:32"
+    },
+    {
+        "userId": "ca27d5ff-54d2-4450-a63f-d75cefb93cef",
+        "name": "Kevin Gifari Adriansyah",
+        "department": "-",
+        "confidence": 0.3946,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-01-11_ca27d5ff-54d2-4450-a63f-d75cefb93cef_clockout.jpg",
+        "replaced_at": "17:40:25"
+    },
+    {
+        "userId": "ca27d5ff-54d2-4450-a63f-d75cefb93cef",
+        "name": "Kevin Gifari Adriansyah",
+        "department": "-",
+        "confidence": 0.4073,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_17-40-25_ca27d5ff-54d2-4450-a63f-d75cefb93cef_clockout.jpg",
+        "replaced_at": "17:40:42"
+    },
+    {
+        "userId": "83da90c2-4986-46b9-8a2e-43199aa9e31c",
+        "name": "Dwi Kartika Sari",
+        "department": "-",
+        "confidence": 0.4021,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_07-57-57_83da90c2-4986-46b9-8a2e-43199aa9e31c_clockout.jpg",
+        "replaced_at": "18:16:57"
+    },
+    {
+        "userId": "17e159e9-f125-453f-8c8e-70f128a3680d",
+        "name": "Rifki Maulana Putra",
+        "department": "-",
+        "confidence": 0.41850000000000004,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_15-11-01_17e159e9-f125-453f-8c8e-70f128a3680d_clockout.jpg",
+        "replaced_at": "18:17:05"
+    },
+    {
+        "userId": "17e159e9-f125-453f-8c8e-70f128a3680d",
+        "name": "Rifki Maulana Putra",
+        "department": "-",
+        "confidence": 0.402,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_18-17-05_17e159e9-f125-453f-8c8e-70f128a3680d_clockout.jpg",
+        "replaced_at": "18:17:20"
+    },
+    {
+        "userId": "83da90c2-4986-46b9-8a2e-43199aa9e31c",
+        "name": "Dwi Kartika Sari",
+        "department": "-",
+        "confidence": 0.3934,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_18-16-57_83da90c2-4986-46b9-8a2e-43199aa9e31c_clockout.jpg",
+        "replaced_at": "18:17:20"
+    },
+    {
+        "userId": "83da90c2-4986-46b9-8a2e-43199aa9e31c",
+        "name": "Dwi Kartika Sari",
+        "department": "-",
+        "confidence": 0.4203,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_18-17-20_83da90c2-4986-46b9-8a2e-43199aa9e31c_clockout.jpg",
+        "replaced_at": "18:17:35"
+    },
+    {
+        "userId": "17e159e9-f125-453f-8c8e-70f128a3680d",
+        "name": "Rifki Maulana Putra",
+        "department": "-",
+        "confidence": 0.4593,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_18-17-20_17e159e9-f125-453f-8c8e-70f128a3680d_clockout.jpg",
+        "replaced_at": "18:17:35"
+    },
+    {
+        "userId": "83da90c2-4986-46b9-8a2e-43199aa9e31c",
+        "name": "Dwi Kartika Sari",
+        "department": "-",
+        "confidence": 0.39130000000000004,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_18-17-35_83da90c2-4986-46b9-8a2e-43199aa9e31c_clockout.jpg",
+        "replaced_at": "18:17:51"
+    },
+    {
+        "userId": "0f38ab1c-a65d-4fb1-a18c-d33086396483",
+        "name": "Annisa Septiani",
+        "department": "-",
+        "confidence": 0.4336,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_12-04-48_0f38ab1c-a65d-4fb1-a18c-d33086396483_clockout.jpg",
+        "replaced_at": "18:29:29"
+    },
+    {
+        "userId": "774cfb8c-d8e8-4f1c-ba8a-77da1152721f",
+        "name": "Roynaldo Davinchi Surbakti",
+        "department": "-",
+        "confidence": 0.41859999999999997,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_17-35-32_774cfb8c-d8e8-4f1c-ba8a-77da1152721f_clockout.jpg",
+        "replaced_at": "18:42:49"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.4266,
+        "date": "2026-05-06",
+        "replaced_snapshot": "2026-05-06_14-17-50_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "18:43:16"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4032,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_07-34-51_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "07:37:12"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3914,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_07-37-12_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "07:41:54"
+    },
+    {
+        "userId": "3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6",
+        "name": "Riezky Nuriadi",
+        "department": "-",
+        "confidence": 0.4163,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-09-29_3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6_clockout.jpg",
+        "replaced_at": "08:09:44"
+    },
+    {
+        "userId": "3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6",
+        "name": "Riezky Nuriadi",
+        "department": "-",
+        "confidence": 0.4653,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-09-44_3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6_clockout.jpg",
+        "replaced_at": "08:09:59"
+    },
+    {
+        "userId": "3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6",
+        "name": "Riezky Nuriadi",
+        "department": "-",
+        "confidence": 0.4089,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-09-59_3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6_clockout.jpg",
+        "replaced_at": "08:10:14"
+    },
+    {
+        "userId": "3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6",
+        "name": "Riezky Nuriadi",
+        "department": "-",
+        "confidence": 0.3996,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-10-14_3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6_clockout.jpg",
+        "replaced_at": "08:10:29"
+    },
+    {
+        "userId": "3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6",
+        "name": "Riezky Nuriadi",
+        "department": "-",
+        "confidence": 0.4178,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-10-29_3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6_clockout.jpg",
+        "replaced_at": "08:10:44"
+    },
+    {
+        "userId": "3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6",
+        "name": "Riezky Nuriadi",
+        "department": "-",
+        "confidence": 0.4219,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-10-44_3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6_clockout.jpg",
+        "replaced_at": "08:10:59"
+    },
+    {
+        "userId": "3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6",
+        "name": "Riezky Nuriadi",
+        "department": "-",
+        "confidence": 0.39159999999999995,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-10-59_3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6_clockout.jpg",
+        "replaced_at": "08:11:14"
+    },
+    {
+        "userId": "3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6",
+        "name": "Riezky Nuriadi",
+        "department": "-",
+        "confidence": 0.4089,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-11-14_3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6_clockout.jpg",
+        "replaced_at": "08:19:27"
+    },
+    {
+        "userId": "2ac8b6d4-9109-49cf-9832-fcaec4393fb4",
+        "name": "Anandira Bizanti Ummaya",
+        "department": "-",
+        "confidence": 0.4274,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_07-52-21_2ac8b6d4-9109-49cf-9832-fcaec4393fb4_clockout.jpg",
+        "replaced_at": "08:19:32"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.42310000000000003,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_07-41-54_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "09:02:08"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3946,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_09-02-08_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:02:10"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4194,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_09-57-22_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "11:48:08"
+    },
+    {
+        "userId": "0f38ab1c-a65d-4fb1-a18c-d33086396483",
+        "name": "Annisa Septiani",
+        "department": "-",
+        "confidence": 0.4131,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_10-38-58_0f38ab1c-a65d-4fb1-a18c-d33086396483_clockout.jpg",
+        "replaced_at": "12:01:56"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.426,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_11-48-08_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "12:02:13"
+    },
+    {
+        "userId": "7d39853a-83ee-4b35-8aa2-b2876d514006",
+        "name": "Tegar Subagdja",
+        "department": "-",
+        "confidence": 0.4435,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_09-56-21_7d39853a-83ee-4b35-8aa2-b2876d514006_clockout.jpg",
+        "replaced_at": "12:02:43"
+    },
+    {
+        "userId": "a064b753-b936-46c2-95cc-ec624b269939",
+        "name": "Putra Adithia Dahana",
+        "department": "-",
+        "confidence": 0.4096,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-03-18_a064b753-b936-46c2-95cc-ec624b269939_clockout.jpg",
+        "replaced_at": "12:04:23"
+    },
+    {
+        "userId": "507d7b44-2769-4a09-86f7-73774dd45adb",
+        "name": "Agnan Mukorobin",
+        "department": "-",
+        "confidence": 0.4357,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-01-54_507d7b44-2769-4a09-86f7-73774dd45adb_clockout.jpg",
+        "replaced_at": "12:05:34"
+    },
+    {
+        "userId": "f350fd2d-a70f-4a32-8090-b7c76b3cd808",
+        "name": "Irfan Zaenal Abidin",
+        "department": "-",
+        "confidence": 0.45840000000000003,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_09-51-44_f350fd2d-a70f-4a32-8090-b7c76b3cd808_clockout.jpg",
+        "replaced_at": "12:05:34"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.40850000000000003,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_10-45-21_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "12:05:38"
+    },
+    {
+        "userId": "b89b6401-8551-4dd7-8d48-f28ff3089c90",
+        "name": "Jefanny Suryawan",
+        "department": "-",
+        "confidence": 0.4374,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_10-45-17_b89b6401-8551-4dd7-8d48-f28ff3089c90_clockout.jpg",
+        "replaced_at": "12:06:38"
+    },
+    {
+        "userId": "a064b753-b936-46c2-95cc-ec624b269939",
+        "name": "Putra Adithia Dahana",
+        "department": "-",
+        "confidence": 0.3934,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-04-23_a064b753-b936-46c2-95cc-ec624b269939_clockout.jpg",
+        "replaced_at": "12:07:33"
+    },
+    {
+        "userId": "0c5901c3-6ee4-4a70-8c92-25d84e494e9f",
+        "name": "Fatimah Azzahro",
+        "department": "-",
+        "confidence": 0.4315,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-02-00_0c5901c3-6ee4-4a70-8c92-25d84e494e9f_clockout.jpg",
+        "replaced_at": "12:13:44"
+    },
+    {
+        "userId": "57e54ed3-dad4-4a6c-8e9e-2a89e88d19c0",
+        "name": "Dewi Aprilia Sari",
+        "department": "-",
+        "confidence": 0.40409999999999996,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-44-36_57e54ed3-dad4-4a6c-8e9e-2a89e88d19c0_clockout.jpg",
+        "replaced_at": "12:44:53"
+    },
+    {
+        "userId": "57e54ed3-dad4-4a6c-8e9e-2a89e88d19c0",
+        "name": "Dewi Aprilia Sari",
+        "department": "-",
+        "confidence": 0.5562,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-44-53_57e54ed3-dad4-4a6c-8e9e-2a89e88d19c0_clockout.jpg",
+        "replaced_at": "12:45:08"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.3954,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-05-38_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "13:24:47"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4217,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-02-13_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:49:53"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4006,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_13-49-53_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "13:53:49"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.4217,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_13-24-47_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "14:03:23"
+    },
+    {
+        "userId": "89ff7506-4147-48a0-8fa9-bd347ead2685",
+        "name": "Jeremy Suryawan",
+        "department": "-",
+        "confidence": 0.3993,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-03-23_89ff7506-4147-48a0-8fa9-bd347ead2685_clockout.jpg",
+        "replaced_at": "14:03:48"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.4303,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-04-34_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "14:07:31"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.41490000000000005,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-07-31_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "14:07:46"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.41859999999999997,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-07-46_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "14:08:08"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3918,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_13-53-49_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:23:01"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3993,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-23-01_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:25:18"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.40299999999999997,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-25-18_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:25:54"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4307,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-25-54_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:26:52"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-26-52_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:27:07"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.444,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-27-07_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:29:36"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5293,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-29-36_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:31:51"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4224,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-31-51_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:32:41"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3906,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-32-41_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:35:29"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4359,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-35-29_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:35:58"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3967,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-35-58_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:38:41"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4093,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-38-41_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:39:07"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.43920000000000003,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-39-07_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:44:01"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.42969999999999997,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-44-01_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:54:22"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3922,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-54-22_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:55:41"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.40619999999999995,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-55-41_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:56:37"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.44420000000000004,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-56-37_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:57:52"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.40590000000000004,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-57-52_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:58:26"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6315999999999999,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-58-26_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:58:41"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4682,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-58-41_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:59:20"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.39189999999999997,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-59-20_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "14:59:41"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.46909999999999996,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-59-41_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:02:12"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.42090000000000005,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-02-12_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:03:49"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3945,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-03-49_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:04:05"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4607,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-04-05_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:04:37"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.49810000000000004,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-04-37_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:05:19"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6774,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-05-19_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:05:34"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4542,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-05-34_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:05:54"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5979,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-05-54_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:06:09"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.42619999999999997,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-06-09_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:06:52"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.41619999999999996,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-06-52_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:07:07"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4031,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-07-07_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:07:55"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.41,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-07-55_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:09:16"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4061,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-09-16_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:11:14"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.39020000000000005,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-11-14_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:11:36"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4119,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-11-36_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:12:05"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.42560000000000003,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-12-05_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:13:21"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.3921,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-13-21_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:13:54"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6451,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-13-54_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:14:09"
+    },
+    {
+        "userId": "2ac8b6d4-9109-49cf-9832-fcaec4393fb4",
+        "name": "Anandira Bizanti Ummaya",
+        "department": "-",
+        "confidence": 0.396,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-19-32_2ac8b6d4-9109-49cf-9832-fcaec4393fb4_clockout.jpg",
+        "replaced_at": "15:29:05"
+    },
+    {
+        "userId": "a064b753-b936-46c2-95cc-ec624b269939",
+        "name": "Putra Adithia Dahana",
+        "department": "-",
+        "confidence": 0.39030000000000004,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-07-33_a064b753-b936-46c2-95cc-ec624b269939_clockout.jpg",
+        "replaced_at": "15:48:27"
+    },
+    {
+        "userId": "7a4f86d0-75ae-4e2d-904a-1711bf97d3ab",
+        "name": "Melati Septiana",
+        "department": "-",
+        "confidence": 0.49560000000000004,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-04-35_7a4f86d0-75ae-4e2d-904a-1711bf97d3ab_clockout.jpg",
+        "replaced_at": "17:05:23"
+    },
+    {
+        "userId": "5e35a7ef-73a7-486a-8812-57429b9a92d8",
+        "name": "Bunga Nur Ramadhan",
+        "department": "-",
+        "confidence": 0.41450000000000004,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-13-25_5e35a7ef-73a7-486a-8812-57429b9a92d8_clockout.jpg",
+        "replaced_at": "17:07:16"
+    },
+    {
+        "userId": "2ac8b6d4-9109-49cf-9832-fcaec4393fb4",
+        "name": "Anandira Bizanti Ummaya",
+        "department": "-",
+        "confidence": 0.3918,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-29-05_2ac8b6d4-9109-49cf-9832-fcaec4393fb4_clockout.jpg",
+        "replaced_at": "17:19:45"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.4117,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-14-09_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "17:19:45"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.40740000000000004,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_17-14-33_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "17:21:39"
+    },
+    {
+        "userId": "b89b6401-8551-4dd7-8d48-f28ff3089c90",
+        "name": "Jefanny Suryawan",
+        "department": "-",
+        "confidence": 0.4031,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-06-38_b89b6401-8551-4dd7-8d48-f28ff3089c90_clockout.jpg",
+        "replaced_at": "17:21:49"
+    },
+    {
+        "userId": "507d7b44-2769-4a09-86f7-73774dd45adb",
+        "name": "Agnan Mukorobin",
+        "department": "-",
+        "confidence": 0.3995,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-05-34_507d7b44-2769-4a09-86f7-73774dd45adb_clockout.jpg",
+        "replaced_at": "17:25:21"
+    },
+    {
+        "userId": "2b4fde0f-ee74-47f3-b63b-4560e08d20d6",
+        "name": "Ayu Pertiwi",
+        "department": "-",
+        "confidence": 0.4326,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_14-08-08_2b4fde0f-ee74-47f3-b63b-4560e08d20d6_clockout.jpg",
+        "replaced_at": "17:25:51"
+    },
+    {
+        "userId": "1f5dd144-213e-41fc-9e01-4588145c7b48",
+        "name": "Johanes",
+        "department": "-",
+        "confidence": 0.40869999999999995,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_17-21-39_1f5dd144-213e-41fc-9e01-4588145c7b48_clockout.jpg",
+        "replaced_at": "17:27:49"
+    },
+    {
+        "userId": "7d39853a-83ee-4b35-8aa2-b2876d514006",
+        "name": "Tegar Subagdja",
+        "department": "-",
+        "confidence": 0.4409,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-02-43_7d39853a-83ee-4b35-8aa2-b2876d514006_clockout.jpg",
+        "replaced_at": "17:35:28"
+    },
+    {
+        "userId": "a064b753-b936-46c2-95cc-ec624b269939",
+        "name": "Putra Adithia Dahana",
+        "department": "-",
+        "confidence": 0.39549999999999996,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_15-48-27_a064b753-b936-46c2-95cc-ec624b269939_clockout.jpg",
+        "replaced_at": "17:35:37"
+    },
+    {
+        "userId": "0f38ab1c-a65d-4fb1-a18c-d33086396483",
+        "name": "Annisa Septiani",
+        "department": "-",
+        "confidence": 0.46159999999999995,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-01-56_0f38ab1c-a65d-4fb1-a18c-d33086396483_clockout.jpg",
+        "replaced_at": "17:54:13"
+    },
+    {
+        "userId": "17e159e9-f125-453f-8c8e-70f128a3680d",
+        "name": "Rifki Maulana Putra",
+        "department": "-",
+        "confidence": 0.4035,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-06-55_17e159e9-f125-453f-8c8e-70f128a3680d_clockout.jpg",
+        "replaced_at": "18:19:27"
+    },
+    {
+        "userId": "f350fd2d-a70f-4a32-8090-b7c76b3cd808",
+        "name": "Irfan Zaenal Abidin",
+        "department": "-",
+        "confidence": 0.3933,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-05-34_f350fd2d-a70f-4a32-8090-b7c76b3cd808_clockout.jpg",
+        "replaced_at": "18:38:24"
+    },
+    {
+        "userId": "3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6",
+        "name": "Riezky Nuriadi",
+        "department": "-",
+        "confidence": 0.39409999999999995,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_08-19-27_3b346cb4-bbf9-4eb8-984c-3cffa9b57ab6_clockout.jpg",
+        "replaced_at": "18:38:56"
+    },
+    {
+        "userId": "f350fd2d-a70f-4a32-8090-b7c76b3cd808",
+        "name": "Irfan Zaenal Abidin",
+        "department": "-",
+        "confidence": 0.40979999999999994,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_18-38-24_f350fd2d-a70f-4a32-8090-b7c76b3cd808_clockout.jpg",
+        "replaced_at": "18:39:03"
+    },
+    {
+        "userId": "21bc36c7-a177-45cd-bbc8-2bb9a218e29f",
+        "name": "Syahrul",
+        "department": "-",
+        "confidence": 0.45020000000000004,
+        "date": "2026-05-07",
+        "replaced_snapshot": "2026-05-07_12-06-58_21bc36c7-a177-45cd-bbc8-2bb9a218e29f_clockout.jpg",
+        "replaced_at": "19:18:32"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.449,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_07-44-17_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "07:47:16"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.4021,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_07-52-49_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "09:57:53"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.39649999999999996,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_09-57-53_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "09:58:25"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.4028,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_09-58-25_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "09:58:45"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.5217,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_09-58-45_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "09:59:00"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.5659000000000001,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_09-59-00_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "09:59:15"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.39130000000000004,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_09-59-15_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "09:59:30"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.4028,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_09-59-30_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "09:59:53"
+    },
+    {
+        "userId": "235dd0ab-0425-4ea3-9334-85f87254a88a",
+        "name": "Vita Febriyani",
+        "department": "-",
+        "confidence": 0.4578,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_09-59-53_235dd0ab-0425-4ea3-9334-85f87254a88a_clockout.jpg",
+        "replaced_at": "10:00:08"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.5161,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_07-47-16_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "10:37:02"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8118000000000001,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_10-37-02_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:34:25"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8437,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_15-34-25_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:35:22"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.8386,
+        "date": "2026-05-08",
+        "replaced_snapshot": "2026-05-08_15-35-22_e48f8f22-abb8-435d-91b6-0259fe2a021e_clockout.jpg",
+        "replaced_at": "15:35:37"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7728,
+        "date": "2026-05-11",
+        "replaced_snapshot": "2026-05-11_11-10-55_Freza Taruna_clockout.jpg",
+        "replaced_at": "11:11:50"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.7206,
+        "date": "2026-05-11",
+        "replaced_snapshot": "2026-05-11_11-11-50_Freza Taruna_clockout.jpg",
+        "replaced_at": "11:12:46"
+    },
+    {
+        "userId": "e48f8f22-abb8-435d-91b6-0259fe2a021e",
+        "name": "Freza Taruna",
+        "department": "-",
+        "confidence": 0.6491,
+        "date": "2026-05-11",
+        "replaced_snapshot": "2026-05-11_11-12-46_Freza Taruna_clockout.jpg",
+        "replaced_at": "11:24:19"
+    }
+]
